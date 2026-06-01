@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futuristic Product Card</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background: #111;
+      border-radius: 20px;
+      padding: 20px;
+      width: 280px;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(0,0,0,0.7);
+      border: 2px solid #2a2a2a;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 0 30px rgba(0,255,200,0.4);
+    }
+
+    .image-box {
+      background: #eee;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 15px;
+    }
+
+    .image-box img {
+      width: 100%;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.1);
+    }
+
+    h2 {
+      color: #fff;
+      font-size: 16px;
+      margin-bottom: 5px;
+      letter-spacing: 1px;
+    }
+
+    .coming {
+      color: #00ffcc;
+      font-size: 12px;
+      margin-bottom: 15px;
+      text-shadow: 0 0 8px #00ffcc;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    button {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 12px;
+      transition: all 0.3s ease;
+    }
+
+    .buy {
+      background: transparent;
+      color: #00bfff;
+      border: 2px solid #00bfff;
+    }
+
+    .buy:hover {
+      background: #00bfff;
+      color: #000;
+      box-shadow: 0 0 10px #00bfff;
+    }
+
+    .cart {
+      background: #fff;
+      color: #000;
+    }
+
+    .cart:hover {
+      background: #ccc;
+      box-shadow: 0 0 10px #fff;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="image-box">
+      <!-- Replace with your image link if needed -->
+      <img src="https://png.pngtree.com/png-vector/20241018/ourmid/pngtree-running-shoes-or-sneakers-on-a-transparent-background-png-image_14112954.png" alt="Futuristic Shoe">
+    </div>
+
+    <h2>FUTURISTIC HC SHOE</h2>
+    <p class="coming">COMING SOON</p>
+
+    <div class="buttons">
+      <button class="buy">BUY NOW</button>
+      <button class="cart">ADD TO CART</button>
+    </div>
+  </div>
+
+</body>
+</html>
