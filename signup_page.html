@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SIGNUP</title>
+    <style>
+        body {
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf4lzXmMqO6UysKSp51JljVPW2jPR_80q-BQ&s');
+            background-size: 600px 450px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            background-color: #865555;
+            margin: 0;
+            padding: 0;
+            height: 100vh;/*will make the height of webpage according
+                            to the height of the screen*/
+                            display: flex;
+                            justify-content: center;
+                             align-items: center;
+                             
+        }
+        
+        .card {
+            background-color: #333;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 500px;
+            height: 450px;
+        }
+    
+        h2 {
+            color: #c71212;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        button {
+            background-color: #c71212;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 1.6px;
+            
+        }
+        button:hover {
+            background-color: #a5a50e;
+        }/*when someone hover the mouse on the button 
+        the color will change to yellow-green*/
+        form{
+            display: flex;
+            flex-direction: column;
+            margin-top: 10px;
+            gap: 10px;
+        }
+        .full {
+            width: 95%;
+        }
+        .half {
+            width: 48%;
+            padding: 10px;
+            margin-left: 100px;
+           /* margin-left:auto*/
+            
+        }
+        .row{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+        }
+        .row input {
+            flex:1;
+            
+        }
+        input {
+            width: 100px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 5px solid #b34e4e;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!--<marquee behavior="scroll" direction="left">Welcome to our signup page!>-->
+    <div class="card">
+        <h2 >SIGN UP</h2>
+        <form>
+            <input type="email" placeholder="email" class="full">
+            <div class="row">
+            <input type="text"placeholder="first name">
+            <input type="text"placeholder="last name">
+            </div>
+        
+            
+            <input type="password" placeholder="password" class="half">
+            <button type="submit">SIGN UP</button>
+        </form>
+    </div>
+<!-- </marquee> -->
+    
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> LOGIN</title>
+    <style>
+        body {
+            background-image: url('https://images.ctfassets.net/3sjsytt3tkv5/48dw0Wqg1t7RMqLrtodjqL/d72b35dae2516fa64803f4de2ab8e30f/Avengers-_Endgame_-_Header_Image.jpeg ');
+            background-size: cover;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            background-color: #865555;
+            margin: 0;
+            padding: 0;
+            height: 100vh;/*will make the height of webpage according
+                            to the height of the screen*/
+                            display: flex;
+                            justify-content: center;
+                             align-items: center;
+                             
+        }
+        h2::before {
+ content: "★ ";
+}
+
+        .card {
+            background-color: #333;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 220px;
+            height: 220px;
+        }
+        h2 {
+            color: #c71212;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        button {
+            background-color: #c71212;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 1.6px;
+            
+        }
+        button:hover {
+            background-color: #a5a50e;
+        }/*when someone hover the mouse on the button 
+        the color will change to yellow-green*/
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input {
+            padding: 10px;
+            border-radius: 5px;
+            border: 5px solid #b34e4e;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2 >LOGIN</h2>
+        <form>
+            <input type="text" placeholder="email"><br><br>
+            
+            <input type="password" placeholder="password"><br><br>
+            <button type="submit">LOGIN</button>
+        </form>
+    </div>
+    
+</body>
+</html>
