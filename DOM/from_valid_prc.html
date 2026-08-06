@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form validation</title>
+</head>
+
+
+<style>
+    form{
+        width:100px;
+    }
+.field{
+    margin-bottom:15px;
+    
+}
+ label
+        {
+            display:block;
+            margin-bottom:5px;
+        }
+
+
+         .error
+        {
+            color:red;
+            font-size:14px;
+        }
+
+
+
+</style>
+
+
+<body>
+    <form id="regform" novalidate> 
+
+    <div class="field">
+
+        <label>Website</label>
+        <input type="url" id="website" required>
+        <small
+        id="websiteerror"
+        class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>Email</label>
+            <input type="email" id="email" required>
+            <small
+            id="emailerror"
+            class="error"></small>
+            </div>
+
+            <div class="field">
+                <label>Password</label>
+                <input type="password" id="password" required>
+                <small id="passworderror"
+                class="error"></small>
+            </div>
+
+            <div class="field">
+                <label>Confirm password</label>
+                <input type="password" id="confirmpassword" required>
+                <small id="confirmpassworderror"
+                class="error"></small>
+            </div>
+
+            <div class="field">
+                <label>phone number</label>
+                <input type="number" id="phonenumber"  required>
+                <small id="phonenumbererror"
+                class="error"></small>
+            </div>
+            <div class="field">
+                <label>
+                <input type="checkbox" id="terms">
+
+                i agree to terms and conditions</label>
+
+                <small id="termserror" class="error"></small>
+            </div>
+
+            
+
+            <button type="submit">register</button>
+        </form>
+
+
+        <script>
+            const form=document.getElementById("regform");
+            const website=document.getElementById("website");
+            const email=document.getElementById("email");
+            const password=document.getElementById("password");
+            const confirmpassword=document.getElementById("confirmpassword");
+            const phonenumber=document.getElementById("phonenumber");
+            const terms = document.getElementById("terms");
+
+
+const websiteerror =document.getElementById("websiteerror");
+
+const emailerror =document.getElementById("emailerror");
+
+const passworderror =document.getElementById("passworderror");
+
+const confirmpassworderror =document.getElementById("confirmpassworderror");
+
+const phonenumbererror =document.getElementById("phonenumbererror");
+
+const termserror =document.getElementById("termserror");
+
+
+form.addEventListener("submit",function(event){
+websiteerror.textContent="";
+emailerror.textContent="";
+passworderror.textContent="";
+confirmpassworderror.textContent="";
+phonenumbererror.textContent="";
+
+
+if(website.value.trim()==="")
+{
+    event.preventDefault();
+    websiteerror.textContent="website is required";
+}
+else if (!website.value.startsWith("https://"))
+{
+    event.preventDefault();
+    websiteerror.textContent="website must start with https";
+}
+
+if(!email.value.endsWith("@gmail.com"))
+{
+event.preventDefault()
+emailerror.textContent="only gmail id accepted";
+}
+
+if(password.value.length<8)
+{
+    event.preventDefault();
+    passworderror.textContent="password too short";
+}
+else if(!/[A-Z]/.test(password.value))
+{
+    event.preventDefault();
+    passworderror.textContent="must contain an upper case";
+
+}
+else if(!/[a-z]/.test(password.value))
+{
+    event.preventDefault();
+    passworderror.textContent="must contain a lower case";
+}
+
+else if(!/[0-9]/.test(password.value))
+{
+    event.preventDefault();
+    passworderror.textContent="must contain a number";
+}
+
+if(password.value!== confirmpassword.value)
+{
+    event.preventDefault();
+    confirmpassworderror.textContent="password missmatch";
+}
+
+if(!/^[0-9]{10}$/.test(phonenumber.value))
+{
+   event.preventDefault();
+    phonenumbererror.textContent="must be 10 digit long";
+}
+
+if(!terms.checked)
+{
+    event.preventDefault();
+    termserror.textContent="you must accept the terms and condition";
+}
+
+
+
+})
+
+   </script>
+    
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="head"> welcome</h1>
+    <button id="btn">change heading</button>
+
+    <script>
+const hd=document.getElementById("head");
+const bt=document.getElementById("btn");
+
+
+bt.addEventListener("click",function(){
+    hd.textContent="hello there";
+    hd.style.color="red";
+    hd.style.fontSize="40px";
+})
+
+
+
+    </script>
+    
+</body>
+</html>

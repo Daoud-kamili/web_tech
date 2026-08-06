@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>validation form</title>
+
+    </head>
+
+    <style>
+.field{
+    
+    
+    
+    margin-bottom:8px;
+}
+
+
+    </style>
+
+    <body>
+<form id="regform" novalidate>
+    <div class="field">
+        <label>name</label>
+        <input type="text" id="name" required>
+        <small id="nameerror"
+        class="error"></small>
+    </div>
+
+    <div class="field">
+        <label>password</label>
+        <input type="password" id="password" required>
+        <small id="passworderror"
+        class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>email</label>
+            <input type="email" id="email" required>
+            <small id="emailerror"
+            class="error"></small>
+        </div>
+    
+        <button type="submit">submit</button>
+
+</form>
+
+
+<script>
+    const form=document.getElementById("regform");
+    const name=document.getElementById("name");
+    const password=document.getElementById("password");
+    const email=document.getElementById("email");
+
+    const nameerror=document.getElementById("nameerror");
+    const passworderror=document.getElementById("passworderror");
+    const emailerror=document.getElementById("emailerror");
+
+    form.addEventListener("submit",function(event){
+
+        if(name.value.trim()==="")
+    {
+        event.preventDefault();
+        nameerror.textContent="name cant be empty";
+    }
+
+    if(!/[A-Z]/.test(password.value))
+    {
+        event.preventDefault();
+        passworderror.textContent="must contain upper case";
+    }
+else if(!/[a-z]/.test(password.value))
+{
+    event.preventDefault();
+    passworderror.textContent="must contain lower case"
+}
+
+else if(!/[0-9]/.test(password.value))
+{
+    event.preventDefault();
+    passworderror.textContent="must contain a number"
+}
+
+if(!email.value.endsWith("@gmail.com"))
+{
+    event.preventDefault();
+    emailerror.textContent="only gmail accepted";
+
+}
+
+  });
+</script>
+
+    </body>
+
+
+</html>
