@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+<style>
+    .box{
+        background-color: red;
+        width:200px;
+        height:200px;
+    }
+</style>
+
+
+<body>
+
+    <div class="box"></div>
+    <button id="btn1">slideup</button>
+    <button id="btn2">slidedown</button>
+    <button id="btn3">slidetoggle</button>
+    <button id="btn4">animate</button>
+
+    <script>
+        $('#btn1').click(function()
+        {
+            $('.box').slideUp(100)
+        })
+
+
+         $('#btn2').click(function()
+        {
+            $('.box').slideDown(100)
+        })
+
+
+         $('#btn3').click(function()
+        {
+            $('.box').slideToggle(100)
+        })
+
+
+        $('#btn4').click(function()
+        {
+            $('.box').animate(
+                {
+                    width:'300px',
+                    height:'300px',
+                   
+                }
+            )
+           
+        })
+    </script>
+    
+</body>
+</html>

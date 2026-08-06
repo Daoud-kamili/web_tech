@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #box{
+        background-color: blue;
+        width:100px;
+        height:100px
+    }
+</style>
+<script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+ 
+
+<body>
+
+    <div id="box"></div>
+    <button id="btn1">hide</button>
+    <button id="btn2">show</button>
+    <button id="btn3">toggle</button>
+    <button id="btn4">fadein</button>
+    <button id="btn5">fadeout</button>
+    <button id="btn6">fadetoggle</button>
+
+    <script>
+$('#btn1').click(function()
+{
+   $('#box').hide(2000);
+})
+
+$('#btn2').click(function()
+{
+   $('#box').show(2000);
+})
+
+
+$('#btn3').click(function()
+{
+   $('#box').toggle(200);
+})
+
+$('#btn4').click(function()
+{
+    $('#box').fadeIn(200);
+})
+
+$('#btn5').click(function()
+{
+    $('#box').fadeOut(200);
+})
+
+$('#btn6').click(function()
+{
+    $('#box').fadeToggle(200);
+})
+
+
+    </script>
+    
+</body>
+</html>

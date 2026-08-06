@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <div id="box" style="background-color: red; width: 100px;height:100px;"></div>
+    <div class="box" style="background-color: green;width: 100px;height: 100px;"></div>
+   <button id="btn">click me</button>
+   <script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+   <script>
+   // $('div').slideUp(5000)//it will make all the div to slide up
+   // $('#box').slideUp(5000)//it will make the div having id=box move up
+   // $('.box').slideUp(5000)//it will make the div having class box move up
+
+//events:-
+$('#btn').click(function()
+{
+    $('.box').slideUp(5000)
+})
+
+  
+
+
+
+    </script>
+    
+</body>
+</html>

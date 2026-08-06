@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+</head>
+<body>
+     <div id="b" class="box">welcome<i> to </i>  jquery</div>
+    <button id="btn1">click</button>
+   
+
+
+    <script>
+        $('#btn1').click(function()
+        {
+        // console.log($("#b").removeClass('box'));//this will remove the class from the div
+        console.log($("#b").toggleClass('box'));//this will toggle between add and remove class
+     //   console.log($("#b").addClass('box'));//this adds class to div having id b..i.e if we hadnt given it a class earlier
+        })
+    
+    </script> 
+    
+</body>
+</html>
